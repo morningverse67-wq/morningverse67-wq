@@ -4,24 +4,23 @@
 
 # CarryOn
 
-**Every AI coding session, at a glance. Back up and compact the full ones with one press.**
+**Hand work to your AI staff.**
 
-For people who run many Claude Code, Codex, Aside and Gemini CLI sessions. **Free on Mac, Windows, iPhone and Android.**
+Pick a task card and your AI staff gets it done. Seeing how full each AI coding session is (Claude Code, Codex, Aside, Gemini CLI), and backing up and tidying the full ones, is all still there. **Free on Mac, Windows, iPhone and Android.**
 
 **[⬇ Mac](https://carryon-app.pages.dev/download?s=github)** &nbsp;·&nbsp; **[iPhone (App Store)](https://apps.apple.com/app/id6831468074?ct=github)** &nbsp;·&nbsp; [Windows (Microsoft Store)](https://carryon-app.pages.dev/download/windows?s=github) &nbsp;·&nbsp; [Android (Google Play)](https://play.google.com/store/apps/details?id=io.github.carryon.phone) &nbsp;·&nbsp; [Website](https://carryon-app.pages.dev/?s=github&lang=en)
 
 <sub>macOS 14+ · iOS 15+ · Windows 10 1903+ x64 · Android 7+ (the phone apps need CarryOn on your computer) · Free</sub>
 
-<a href="https://carryon-app.pages.dev/?s=github&lang=en"><img src="https://raw.githubusercontent.com/morningverse67-wq/carryon-app/main/docs/img/demo.gif" width="560" alt="CarryOn backing up a session and compacting it (sample data)" /></a>
+<a href="https://carryon-app.pages.dev/?s=github&lang=en"><img src="https://raw.githubusercontent.com/morningverse67-wq/carryon-app/main/docs/img/demo.gif" width="560" alt="The CarryOn window: giving work to the AI staff and the card that asks before a message goes out (sample data)" /></a>
 
 </div>
 
-- **See every session's context** — what's waiting for you, what's almost full, what's running.
-- **One press backs up and compacts** — CarryOn types `/compact` into the terminal of a running Claude Code session, right where it runs. The session stays open and keeps its memory.
-- **Memory Guard** — when Claude Code compacts by itself, the conversation from just before is kept for 14 days, and your role, open to-dos and “Keep in mind” notes are put back right after.
-- **One tap on the phone** — [Compact] in the phone's alert has your computer compact that session right away (Android now, iPhone from 1.8.0).
-- **Roles and teams** — give a session a role, name a group of sessions as a team.
-- **Close idle Claude Code sessions** — and see which ones read the most tokens in the last 24 hours.
+- **Give work with one card** — pick the picture closest to your day (home, shop, office), press Assign on a card, and the first result appears right away.
+- **Your AI staff in one window** — who is working, who waits for your OK, and what got done today.
+- **Asks before anything goes out** — work that leaves your computer, like sending a message, always waits for your OK first.
+- **Your phone in the loop** — see what your AI staff did from your phone.
+- **Long conversations stay tidy** — when an AI coding session gets long, one press backs it up and tidies it, and the conversation from before is kept.
 
 ```sh
 curl -fsSL https://carryon-app.pages.dev/install.sh | sh
@@ -39,8 +38,8 @@ curl -fsSL https://carryon-app.pages.dev/install.sh | sh
 
 <br />
 
-**AI 코딩 세션, 꽉 차기 전에 버튼 하나로 정리.**  
-Claude Code·Codex·Aside·Gemini CLI 세션을 여러 개 돌리는 사람을 위한 앱이에요. **맥·윈도우·아이폰·안드로이드 다 무료예요**. 세션마다 컨텍스트가 얼마나 찼는지 보여 주고, 버튼 한 번이면 백업한 뒤 실행 중인 Claude Code 세션의 터미널에 `/compact`를 넣어 그 자리에서 정리해요. 기억 지킴을 켜 두면 Claude Code가 스스로 압축할 때도 직전 대화를 14일 보관하고, 역할·남은 할 일·‘꼭 기억할 것’을 압축 뒤에 다시 넣어 줘요. 폰 알림의 [메모리 정리]를 누르면 컴퓨터가 바로 정리해요(Android는 지금, iPhone은 1.8.0부터). 세션에 역할을, 세션 묶음에 부서 이름을 붙일 수도 있어요. [Mac](https://carryon-app.pages.dev/download?s=github) · [iPhone (App Store)](https://apps.apple.com/kr/app/id6831468074?ct=github) · [Windows (Microsoft Store)](https://carryon-app.pages.dev/download/windows?s=github) · [Android (Google Play)](https://play.google.com/store/apps/details?id=io.github.carryon.phone)
+**AI 직원에게 일을 맡겨요.**  
+맡길 일을 카드로 고르면 AI 직원이 해 둬요. 내 하루와 가까운 그림(집 · 가게 · 회사)을 고르고 카드의 ‘맡기기’를 누르면 첫 결과가 바로 나와요. 누가 일하는 중인지, 누가 확인을 기다리는지, 오늘 무엇을 해 뒀는지 창 하나에서 보여요. 문자 보내기처럼 밖으로 나가는 일은 늘 먼저 여쭤봐요. 폰으로도 AI 직원이 한 일을 받아 봐요. Claude Code·Codex·Aside·Gemini CLI 세션이 얼마나 찼는지 보고 백업·정리하는 기능도 그대로 들어 있어요. **맥·윈도우·아이폰·안드로이드 다 무료예요.** [Mac](https://carryon-app.pages.dev/download?s=github) · [iPhone (App Store)](https://apps.apple.com/kr/app/id6831468074?ct=github) · [Windows (Microsoft Store)](https://carryon-app.pages.dev/download/windows?s=github) · [Android (Google Play)](https://play.google.com/store/apps/details?id=io.github.carryon.phone)
 
 </details>
 
