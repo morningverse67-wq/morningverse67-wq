@@ -8,11 +8,11 @@
 
 Pick a task card and your AI staff gets it done. Seeing how full each AI coding session is (Claude Code, Codex, Aside, Gemini CLI), and backing up and tidying the full ones, is all still there. **Free on Mac, Windows, iPhone and Android.**
 
-**[⬇ Mac](https://carryon-app.pages.dev/download?s=github)** &nbsp;·&nbsp; **[iPhone (App Store)](https://apps.apple.com/app/id6831468074?ct=github)** &nbsp;·&nbsp; [Windows (Microsoft Store)](https://carryon-app.pages.dev/download/windows?s=github) &nbsp;·&nbsp; [Android (Google Play)](https://play.google.com/store/apps/details?id=io.github.carryon.phone) &nbsp;·&nbsp; [Website](https://carryon-app.pages.dev/?s=github&lang=en)
+**[⬇ Mac](https://carryon-app.pages.dev/download?s=github)** &nbsp;·&nbsp; **[iPhone (App Store)](https://apps.apple.com/app/id6831468074?ct=github)** &nbsp;·&nbsp; [Windows (Microsoft Store)](https://carryon-app.pages.dev/download/windows?s=github) &nbsp;·&nbsp; [Android (direct download)](https://carryon-app.pages.dev/download/android?s=github) &nbsp;·&nbsp; [Website](https://carryon-app.pages.dev/?s=github&lang=en)
 
 <sub>macOS 14+ · iOS 15+ · Windows 10 1903+ x64 · Android 7+ (the phone apps need CarryOn on your computer) · Free</sub>
 
-<a href="https://carryon-app.pages.dev/?s=github&lang=en"><img src="https://raw.githubusercontent.com/morningverse67-wq/carryon-app/main/docs/img/demo.gif" width="560" alt="The CarryOn window: giving work to the AI staff and the card that asks before a message goes out (sample data)" /></a>
+<a href="https://carryon-app.pages.dev/?s=github&lang=en"><img src="https://carryon-app.pages.dev/img/og-1220.png" width="560" alt="CarryOn: hand work to AI, even if it’s your first time. Phone screen with 3 done and 1 waiting for you (sample data)" /></a>
 
 </div>
 
@@ -39,7 +39,7 @@ curl -fsSL https://carryon-app.pages.dev/install.sh | sh
 <br />
 
 **AI 직원에게 일을 맡겨요.**  
-맡길 일을 카드로 고르면 AI 직원이 해 둬요. 내 하루와 가까운 그림(집 · 가게 · 회사)을 고르고 카드의 ‘맡기기’를 누르면 첫 결과가 바로 나와요. 누가 일하는 중인지, 누가 확인을 기다리는지, 오늘 무엇을 해 뒀는지 창 하나에서 보여요. 문자 보내기처럼 밖으로 나가는 일은 늘 먼저 여쭤봐요. 폰으로도 AI 직원이 한 일을 받아 봐요. Claude Code·Codex·Aside·Gemini CLI 세션이 얼마나 찼는지 보고 백업·정리하는 기능도 그대로 들어 있어요. **맥·윈도우·아이폰·안드로이드 다 무료예요.** [Mac](https://carryon-app.pages.dev/download?s=github) · [iPhone (App Store)](https://apps.apple.com/kr/app/id6831468074?ct=github) · [Windows (Microsoft Store)](https://carryon-app.pages.dev/download/windows?s=github) · [Android (Google Play)](https://play.google.com/store/apps/details?id=io.github.carryon.phone)
+맡길 일을 카드로 고르면 AI 직원이 해 둬요. 내 하루와 가까운 그림(집 · 가게 · 회사)을 고르고 카드의 ‘맡기기’를 누르면 첫 결과가 바로 나와요. 누가 일하는 중인지, 누가 확인을 기다리는지, 오늘 무엇을 해 뒀는지 창 하나에서 보여요. 문자 보내기처럼 밖으로 나가는 일은 늘 먼저 여쭤봐요. 폰으로도 AI 직원이 한 일을 받아 봐요. Claude Code·Codex·Aside·Gemini CLI 세션이 얼마나 찼는지 보고 백업·정리하는 기능도 그대로 들어 있어요. **맥·윈도우·아이폰·안드로이드 다 무료예요.** [Mac](https://carryon-app.pages.dev/download?s=github) · [iPhone (App Store)](https://apps.apple.com/kr/app/id6831468074?ct=github) · [Windows (Microsoft Store)](https://carryon-app.pages.dev/download/windows?s=github) · [Android (direct download)](https://carryon-app.pages.dev/download/android?s=github)
 
 </details>
 
