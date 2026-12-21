@@ -31,6 +31,9 @@ curl -fsSL https://carryon-app.pages.dev/install.sh | sh
 - [backend-proof](https://github.com/morningverse67-wq/backend-proof): common backend interview questions, each answered with a 30-second answer and numbers I measured myself (N+1, indexes, locks, caches · Python and Java)
 - [backend-interview-lab](https://github.com/morningverse67-wq/backend-interview-lab): backend interview answers backed by numbers from those experiments
 - [Velog](https://velog.io/@morningverse): write-ups of what I measure and build (Korean)
+- [Pennit](https://pennit-app.pages.dev/en/): a budget app where you write spending like a text message (iPhone)
+- [반응노트](https://baneungnote.pages.dev/): 30-second promo videos for small shops, made from a few phone clips (Korean)
+- [속사정연구소](https://soksajeong-lab.pages.dev/): short videos on why dogs and cats do what they do (Korean)
 - [만떠](https://mantteo.com): a place to make things and talk about them (Korean)
 
 <details>
