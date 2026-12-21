@@ -34,7 +34,6 @@ curl -fsSL https://carryon-app.pages.dev/install.sh | sh
 - [Pennit](https://pennit-app.pages.dev/en/): a budget app where you write spending like a text message (iPhone)
 - [반응노트](https://baneungnote.pages.dev/): 30-second promo videos for small shops, made from a few phone clips (Korean)
 - [속사정연구소](https://soksajeong-lab.pages.dev/): short videos on why dogs and cats do what they do (Korean)
-- [만떠](https://mantteo.com): a place to make things and talk about them (Korean)
 
 <details>
 <summary>한국어</summary>
